@@ -1,0 +1,6 @@
+2026-07-06 03:12:23 | INFO     | bot.orders | Order request | {'symbol': 'BTCUSDT', 'side': 'BUY', 'type': 'MARKET', 'quantity': 0.01}
+2026-07-06 03:12:23 | INFO     | bot.orders | Order response | {'orderId': 123456789, 'symbol': 'BTCUSDT', 'status': 'FILLED', 'side': 'BUY', 'type': 'MARKET', 'executedQty': '0.01', 'avgPrice': '60123.40'}
+2026-07-06 03:12:23 | INFO     | bot.orders | Order request | {'symbol': 'BTCUSDT', 'side': 'SELL', 'type': 'LIMIT', 'quantity': 0.01, 'price': 65000.0, 'timeInForce': 'GTC'}
+2026-07-06 03:12:23 | INFO     | bot.orders | Order response | {'orderId': 987654321, 'symbol': 'BTCUSDT', 'status': 'NEW', 'side': 'SELL', 'type': 'LIMIT', 'executedQty': '0.00'}
+2026-07-06 03:12:23 | INFO     | bot.orders | Order request | {'symbol': 'BTCUSDT', 'side': 'BUY', 'type': 'MARKET', 'quantity': 100}
+2026-07-06 03:12:23 | ERROR    | bot.orders | Binance API error placing order | code=-2010 msg=Account has insufficient balance
